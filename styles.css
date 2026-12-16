@@ -1,2 +1,41 @@
 
-/* Your CSS Code here. */
+/* Your CSS Code here. */#holder{
+width: 200px;
+height: 200px;
+display: grid;
+
+border: 1px solid aquamarine;
+
+}
+
+.box{
+  border: 1px solid black;
+
+}
+
+.green{
+  background-color: green;
+}
+
+.red{
+  background-color: red;
+}
+
+.yellow{
+  background-color: yellow;
+}
+
+.blue{
+  background-color: blue;
+}
+
+#box1{
+ grid-row-start: 2;
+ grid-row-end: 2;
+}
+
+#box2{
+  grid-row-start: 2;
+  grid-row-end: 2;
+}
+
